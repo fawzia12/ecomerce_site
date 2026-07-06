@@ -1,0 +1,6 @@
+{
+  "name": "Saif Interior",
+  "description": "Premium interior design & construction company in Dhaka, Bangladesh.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
